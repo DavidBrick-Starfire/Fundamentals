@@ -20,6 +20,7 @@ struct ContentView: View {
                     .foregroundStyle(.orange)
 
             }
+            
    //         .frame(width: 300)
             Text("You Are Awesome!")
                 .font(.largeTitle)
